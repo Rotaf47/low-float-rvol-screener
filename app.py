@@ -22,7 +22,7 @@ st.markdown(
 
 tickers_input = st.text_area(
     "Enter tickers separated by commas",
-    value="VBIO, SIF, AIMD, IGC, XCUR, APRE, JSPR, ATOS",
+    value="",
     height=120
 )
 
